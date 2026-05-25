@@ -1,0 +1,6 @@
+{
+  "name": "MCA Placement Prep Hub",
+  "description": "Comprehensive placement and recruitment preparation resource built specifically for Master of Computer Applications (MCA) students. Features company-specific syllabus and patterns, recently asked interview & coding questions in MNCs, and freshers' opportunities.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
